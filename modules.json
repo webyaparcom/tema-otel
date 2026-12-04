@@ -77,7 +77,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)"
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "diamond",
@@ -2005,7 +2006,7 @@
       "category": "contact",
       "id": "k9ct01",
       "desing": {
-        "color": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -3742,7 +3743,7 @@
       "name": "Değer Yörünge — merkez başlık çevresinde değerler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3860,7 +3861,7 @@
       "name": "Değer Yörünge — merkez başlık çevresinde değerler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4187,7 +4188,7 @@
         "video": "",
         "video_mobil": "",
         "poster": "",
-        "img": "o8ik8n/otel-oda-1.webp",
+        "img": "otel-oda-1.webp",
         "alt": "Zeytinlik Butik Otel",
         "altyazi": "",
         "autoplay": false,
@@ -4207,8 +4208,46 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "kontrolBg": "rgba(0, 0, 0, 0.5)",
         "kontrolText": "#ffffff",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "color": "var(--mx-site-text, #111318)",
+        "fontcolor": "var(--mx-site-text, #1b1b1b)",
+        "title": {
+          "tr": "Hakkımızda",
+          "en": "About us",
+          "ar": "من نحن"
+        },
+        "name": {
+          "tr": "Zeytinlik Butik Otel",
+          "en": "Zeytinlik Boutique Hotel",
+          "ar": "فندق زيتينليك البوتيك"
+        },
+        "description": {
+          "tr": "Zeytinlik Butik Otel, yerel malzeme ve sade bir hizmetle küçük ölçekli bir konaklama deneyimi sunmayı amaçlayan kurgusal bir demo oteldir. Bu sitedeki belge numaraları, adresler ve fiyat bilgileri kurgusaldır.",
+          "en": "Zeytinlik Boutique Hotel is a fictional demo hotel that aims at a small-scale stay with local produce and simple service. Licence numbers, addresses and prices on this site are fictional.",
+          "ar": "فندق زيتينليك البوتيك فندق تجريبي افتراضي يهدف إلى إقامة صغيرة الحجم بمنتجات محلية وخدمة بسيطة. أرقام الرخص والعناوين والأسعار في هذا الموقع افتراضية."
+        },
+        "name2": {
+          "tr": "Yerel kahvaltı",
+          "en": "Local breakfast",
+          "ar": "إفطار محلي"
+        },
+        "spot2": {
+          "tr": "Bahçeden ve çevre üreticilerden gelen malzemeyle hazırlanır.",
+          "en": "Prepared with produce from the garden and nearby growers.",
+          "ar": "يُحضَّر من منتجات الحديقة والمزارعين المجاورين."
+        },
+        "icon2": "free_breakfast",
+        "name3": {
+          "tr": "Sakin ortam",
+          "en": "A quiet setting",
+          "ar": "أجواء هادئة"
+        },
+        "spot3": {
+          "tr": "Yetişkin odaklı sessiz saatler ve geniş bahçe.",
+          "en": "Quiet hours and a large garden.",
+          "ar": "ساعات هدوء وحديقة واسعة."
+        },
+        "icon3": "self_improvement"
       },
       "data": [
         {
@@ -5430,7 +5469,7 @@
       "name": "Değer Yörünge — merkez başlık çevresinde değerler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -5574,8 +5613,8 @@
       "name": "Yorum Kayan Şerit — iki yönde akan alıntı bantları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-text, #111318)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -5715,7 +5754,7 @@
       "name": "Sayfa Dergi — dev başlık, iki sütun metin, numaralı yan dizin",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
